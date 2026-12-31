@@ -1,7 +1,26 @@
 {
   "format": 1,
   "name": "ETChief03",
-  "updatedAt": "2026-12-31T21:29:02.430Z",
+  "updatedAt": "2026-12-31T21:32:56.214Z",
   "packs": [],
-  "signature": "f1LHw9E-x_rc9WPCBg41k5aapwpJE9TlZBOVRzTmlOEHJFYCEtVmsIAKkFo8EqWfQ_q6Agg6ZuN2SpohCTb_CA"
+  "games": [
+    {
+      "id": "turncoat",
+      "name": "Turncoat",
+      "version": "1.0.0",
+      "description": "Online bluffing card game. Opens in your browser.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "e08935fb3d58c5a4",
+        "sha512": "a41dd741edb62a608193d2c4451cb106ed4167f06474d00b2a548c8151929fca415d6edb376290059e66991e0154693863ff3e4e85c6726b10d6deb17cd9c0e5",
+        "size": 749772,
+        "url": "https://github.com/ETChief03/packsync-packs/releases/download/game-turncoat-1.0.0/turncoat-1.0.0.psg"
+      },
+      "sha512": "5ac85a455d079ba9297362a9b9290b3d9e6336c405c570e34e4217489789054ffa08d279e236d193aabcb02999596ddf0771fc3bfa74d325041aa9dcaabd6a4c",
+      "size": 749708,
+      "launch": "Turncoat.exe",
+      "updatedAt": "2026-12-31T21:32:50.982Z"
+    }
+  ],
+  "signature": "YxHOw-8EwtXjTa8jQXOaqe_JC-o9UcVHttsqR2btHm-ZlrIxRInXpoSyUTfuWF1VcxRgthNHhQ2GeHM1vbQnBg"
 }
