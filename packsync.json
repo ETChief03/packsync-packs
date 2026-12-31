@@ -1,27 +1,27 @@
 {
   "format": 1,
   "name": "ETChief03",
-  "updatedAt": "2026-12-31T22:07:27.672Z",
+  "updatedAt": "2026-12-31T23:06:13.851Z",
   "packs": [],
   "games": [
     {
       "id": "turncoat",
       "name": "Turncoat",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Online bluffing card game. Opens in your browser.",
-      "changelog": "Bigger 13x13 board, custom avatars, emotes and new item cards. Captains start on the map.",
+      "changelog": "Adds the latest batch of notes: bigger 17x17 board, new troops, captains and items. Everyone needs this version to play online together.",
       "sealed": {
         "scheme": "psg1",
         "keyId": "e08935fb3d58c5a4",
-        "sha512": "e05c65a20ab095724ab5258289cd43c1a1219a5df8f1b2c189a07c21868cdb7f027325c5f69453a89759ea28806aa6e18bb2e1a9c9ed5eb1c4a2d8b5e051f2f1",
-        "size": 756007,
-        "url": "https://github.com/ETChief03/packsync-packs/releases/download/game-turncoat-1.0.1/turncoat-1.0.1.psg"
+        "sha512": "3274318af921e625e7d0c8ba96c09177b47b84f9d68ba5c6728ecc2c5f1427bcc2adf22f0cbd1fcc6a08970f7941eca518a7db30c2395c0fd1721d1993ddfde5",
+        "size": 763778,
+        "url": "https://github.com/ETChief03/packsync-packs/releases/download/game-turncoat-1.0.2/turncoat-1.0.2.psg"
       },
-      "sha512": "25072e5387051ad1a7d5939fd7bb3532c882ffd632eb401579d711c6e1c7c6f6862f0d8a1b755c4aec71997eb00a6843b3abc2edf9247581c98f4f395dfff901",
-      "size": 755943,
+      "sha512": "4f79d7fb2e655754702c0ac92c1b981afc7314e6dfecf83331ffda4585c4bd1a88780758c01b5ec46d993af99cb05a4ee658e55e2597f2ffb8c885da6e897e5d",
+      "size": 763714,
       "launch": "Turncoat.exe",
-      "updatedAt": "2026-12-31T22:07:23.057Z"
+      "updatedAt": "2026-12-31T23:06:10.011Z"
     }
   ],
-  "signature": "u8u3ZrhyQa7EYfx-rkH8uBHTT9AH6NY3IKkNzLGU2DGdmcvbC2esNOgtELfnm4Qf7uzgkJfIURXwCSTTq9gfAQ"
+  "signature": "7Ky-HAqLIzfQkenGvS2Eqkxcz60ixoDQ2HXPH8Smbcwpab_40rlFgkUhnPpl-J4wNAtLbK1f8zzVOytysrkIBw"
 }
