@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "ETChief03",
-  "updatedAt": "2027-01-01T00:43:02.592Z",
+  "updatedAt": "2027-01-01T05:44:08.740Z",
   "packs": [],
   "games": [
     {
@@ -21,7 +21,24 @@
       "size": 784000,
       "launch": "Turncoat.exe",
       "updatedAt": "2027-01-01T00:42:57.431Z"
+    },
+    {
+      "id": "battle-oath",
+      "name": "Battle Oath",
+      "version": "1.0.0",
+      "description": "Online strategy card game, formerly Turncoat. Opens in your browser.",
+      "sealed": {
+        "scheme": "psg1",
+        "keyId": "e08935fb3d58c5a4",
+        "sha512": "d7bee38b0c9d7ae9446458a7cf863a2a228ead6c73acdc5206315d3143695817fd3f2478b77f1ca110e760fcd5f80ea2012b8301015ba60f11d645cb0f8df3f3",
+        "size": 788699,
+        "url": "https://github.com/ETChief03/packsync-packs/releases/download/game-battle-oath-1.0.0/battle-oath-1.0.0.psg"
+      },
+      "sha512": "982711b809ca5480e80721b5bd13fdf4ff10ef04c4efd5b31df1aeac239030cbde1b64219da294e369a66e6561bd54e517f0fa8939efa47a0104f71c2160c35b",
+      "size": 788619,
+      "launch": "Battle Oath.exe",
+      "updatedAt": "2027-01-01T05:44:04.448Z"
     }
   ],
-  "signature": "IHXZ5ACdXuU_ZSjSgNKAe2dffRP1nimxdPMemdxdz_aUlMCQgRz87pct9_djy6XVYp7BPgntKb7F5tZNJSnyDg"
+  "signature": "A1I63Trw_VBC3ndO_s8MjBpX-CNmWyQfM3HIuUCVZM0_3R19RLtbufPbhyI09MUmhzbzFA0ShkgcKJSqMfBYAA"
 }
